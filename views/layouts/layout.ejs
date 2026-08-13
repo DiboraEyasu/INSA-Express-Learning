@@ -1,15 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Back Node</title>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Grow</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
 </head>
+
 <body>
-    <br>
-    <%- body %>
-    <h1>
-        INSA SUMMER CAMP FULL STACK COURSE.
-    </h1>
+
+ <header class="navbar">
+        <a href="/" class="logo" aria-label="Grow home">
+            <span class="logo-mark">✦</span>
+            grow<span>.</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <a href="/discover">Discover</a>
+            <a href="#today">Today</a>
+            <a href="#journey">My journey</a>
+            <a href="/login">Log in</a>
+            <a href="/signup" class="nav-button">Start growing</a>
+        </nav>
+
+        <button class="menu-button" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span>
+        </button>
+    </header>
+
+
+    <main>
+
+        <%- body %>
+
+    </main>
+
+
+    <footer>
+
+        <p>grow. — progress over perfection.</p>
+
+    </footer>
+
 </body>
+
 </html>

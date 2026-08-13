@@ -1,0 +1,73 @@
+<link rel="stylesheet" href="/css/auth.css">
+
+<section class="auth-page">
+    <div class="auth-shell">
+
+        <aside class="auth-visual">
+            <a href="/" class="auth-mark">grow<span>.</span></a>
+
+            <div class="visual-copy">
+                <p class="eyebrow">A SMALL STEP</p>
+                <h1>Make room for<br><em>what matters.</em></h1>
+                <p>
+                    Start documenting the things you care about,
+                    one honest day at a time.
+                </p>
+            </div>
+
+            <div class="visual-note">
+                <span class="note-dot"></span>
+                progress over perfection.
+            </div>
+        </aside>
+
+        <main class="auth-content">
+            <div class="auth-card">
+                <div class="auth-heading">
+                    <p class="eyebrow">CREATE YOUR JOURNEY</p>
+                    <h2>Welcome to grow.</h2>
+                    <p>
+                        You don't need to have everything figured out.
+                        Just start with what you love.
+                    </p>
+                </div>
+
+                <form action="/signup" method="POST" class="auth-form">
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name"
+                               placeholder="Your name" autocomplete="name" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="you@example.com" autocomplete="email" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password"
+                               placeholder="At least 8 characters"
+                               autocomplete="new-password" minlength="8" required>
+                    </div>
+
+                    <button type="submit" class="auth-button">
+                        Create my journey <span aria-hidden="true">→</span>
+                    </button>
+                </form>
+
+                <p class="auth-switch">
+                    Already have an account?
+                    <a href="/login">Sign in</a>
+                </p>
+
+                <p class="auth-footnote">
+                    A quiet space to document your own growth — not compete
+                    with anyone else's.
+                </p>
+            </div>
+        </main>
+
+    </div>
+</section>

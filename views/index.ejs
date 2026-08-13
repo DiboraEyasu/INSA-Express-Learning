@@ -3,216 +3,344 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Grow — Become who you want to be</title>
-
+    <meta name="description" content="Grow — a quiet place to document progress, practice your passions, and encourage people you care about.">
+    <title>Grow — Progress over perfection</title>
     <link rel="stylesheet" href="/css/style.css">
 </head>
 
 <body>
+    <div class="page-glow page-glow--one" aria-hidden="true"></div>
+    <div class="page-glow page-glow--two" aria-hidden="true"></div>
 
-<header class="navbar">
-    <a href="/" class="logo">Live<span>.</span></a>
+   
 
-    <nav>
-        <a href="/discover">Discover</a>
-        <a href="/login">Log in</a>
-        <a href="/signup" class="nav-button">Start Growing</a>
-    </nav>
-</header>
+    <main>
+        <!-- HERO: intentionally uses the "New Way Of Living" reference composition:
+             large visual area + floating information cards + asymmetry. -->
+        <section class="hero shell" id="top">
+            <div class="hero-copy reveal">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> A QUIET PLACE TO BECOME</p>
 
+                <h1>
+                    Your life is bigger
+                    <span>than your department.</span>
+                </h1>
 
-<main>
+                <p class="hero-text">
+                    Practice the thing you love. Document the small steps.
+                    Find people who are growing too. You don't have to have
+                    everything figured out to begin.
+                </p>
 
-    <!-- HERO -->
+                <div class="hero-actions">
+                    <a href="/signup" class="primary-button magnetic">
+                        Start your journey <span>↗</span>
+                    </a>
+                    <a href="/discover" class="ghost-button">
+                        Explore journeys
+                    </a>
+                </div>
 
-    <section class="hero">
-
-        <div class="hero-content">
-
-            <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
-
-            <h1>
-                Become the person
-                <span>you want to be.</span>
-            </h1>
-
-            <p class="hero-text">
-                Document your progress, discover your passions,
-                encourage your friends and keep moving forward —
-                one day at a time.
-            </p>
-
-            <div class="hero-actions">
-                <a href="/signup" class="primary-button">
-                    Start your journey
-                </a>
-
-                <a href="/discover" class="secondary-button">
-                    Explore journeys
-                </a>
+                <div class="hero-note">
+                    <span class="mini-avatars" aria-hidden="true">
+                        <i>S</i><i>D</i><i>M</i><i>+</i>
+                    </span>
+                    <span><strong>Small steps count.</strong> Come back tomorrow.</span>
+                </div>
             </div>
 
-        </div>
+            <div class="hero-stage reveal reveal-delay" aria-label="A preview of a member journey">
+                <div class="stage-backdrop"></div>
 
-    </section>
+                <div class="floating-chip chip-top">
+                    <span class="chip-icon">◷</span>
+                    <span><strong>Day 18</strong><small>of showing up</small></span>
+                </div>
 
+                <article class="journey-preview">
+                    <div class="preview-image">
+                        <div class="image-shade"></div>
+                        <span class="preview-tag">TODAY'S PRACTICE</span>
+                        <div class="practice-symbol">♪</div>
+                    </div>
 
-    <!-- VERSE -->
+                    <div class="preview-content">
+                        <div>
+                            <p class="muted-label">SARAH · SINGING</p>
+                            <h2>30 minutes of vocals.</h2>
+                        </div>
+                        <span class="streak">12 day streak</span>
+                    </div>
 
-    <section class="verse-section">
+                    <div class="progress-line">
+                        <span></span>
+                    </div>
+                </article>
 
-        <div class="section-label">
-            TODAY'S VERSE
-        </div>
+                <div class="floating-chip chip-bottom">
+                    <span class="spark">✦</span>
+                    <span><strong>One small win</strong><small>is still a win.</small></span>
+                </div>
 
-        <blockquote>
-            "Let us not become weary in doing good,
-            for at the proper time we will reap a harvest
-            if we do not give up."
-        </blockquote>
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+            </div>
+        </section>
 
-        <p class="verse-reference">
-            Galatians 6:9
-        </p>
-
-        <button class="text-button">
-            Share today's verse
-        </button>
-
-    </section>
-
-
-    <!-- DISCOVER -->
-
-    <section class="discover">
-
-        <div class="section-heading">
-
-            <div>
-                <p class="eyebrow">THE COMMUNITY</p>
-
-                <h2>
-                    People are becoming.
-                </h2>
+        <!-- THREE SIMPLE PROMISES -->
+        <section class="promise-section shell reveal">
+            <div class="promise-card promise-card--featured">
+                <span class="card-number">01</span>
+                <div>
+                    <p class="eyebrow">DOCUMENT</p>
+                    <h3>Show what you did.</h3>
+                    <p>Text, photo, short video or voice note. Your journey becomes a record, not a memory.</p>
+                </div>
+                <span class="card-arrow">↗</span>
             </div>
 
-            <a href="/discover">
-                See everyone →
-            </a>
+            <div class="promise-card">
+                <span class="card-number">02</span>
+                <div>
+                    <p class="eyebrow">ENCOURAGE</p>
+                    <h3>Cheer quietly.</h3>
+                    <p>Private encouragement instead of the pressure of a noisy social feed.</p>
+                </div>
+                <span class="card-arrow">↗</span>
+            </div>
 
+            <div class="promise-card">
+                <span class="card-number">03</span>
+                <div>
+                    <p class="eyebrow">GROW</p>
+                    <h3>Follow the thread.</h3>
+                    <p>See your consistency, discover resources and keep your passion visible.</p>
+                </div>
+                <span class="card-arrow">↗</span>
+            </div>
+        </section>
+
+        <!-- TODAY -->
+        <section class="today-section shell" id="today">
+            <div class="section-heading reveal">
+                <div>
+                    <p class="eyebrow">TODAY, NOT SOMEDAY</p>
+                    <h2>Give your passion<br><span>one honest hour.</span></h2>
+                </div>
+                <p class="section-intro">
+                    The point isn't to become extraordinary overnight.
+                    The point is to stop abandoning the part of you that wants to create.
+                </p>
+            </div>
+
+            <div class="today-grid">
+                <article class="verse-card reveal">
+                    <div class="card-topline">
+                        <span>DAILY VERSE</span>
+                        <button class="icon-button" id="shareVerse" aria-label="Share today's verse">↗</button>
+                    </div>
+
+                    <blockquote>
+                        “Let us not become weary in doing good,
+                        for at the proper time we will reap a harvest
+                        if we do not give up.”
+                    </blockquote>
+
+                    <div class="verse-footer">
+                        <strong>Galatians 6:9</strong>
+                        <span>Today's encouragement</span>
+                    </div>
+                </article>
+
+                <article class="checkin-card reveal reveal-delay">
+                    <div class="checkin-orb" aria-hidden="true">✦</div>
+                    <p class="eyebrow">DAILY CHECK-IN</p>
+                    <h3>What did you give your future self today?</h3>
+                    <p>Write one sentence now. Add media later when the real backend arrives.</p>
+
+                    <button class="primary-button full-width" id="openCheckin">
+                        Write today's progress <span>→</span>
+                    </button>
+
+                    <div class="tiny-progress">
+                        <span>Consistency</span>
+                        <strong>7 / 14 days</strong>
+                    </div>
+                    <div class="tiny-track"><span></span></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- DISCOVER / COMMUNITY -->
+        <section class="discover shell" id="journey">
+            <div class="section-heading reveal">
+                <div>
+                    <p class="eyebrow">PEOPLE ARE BECOMING</p>
+                    <h2>Progress worth<br><span>seeing.</span></h2>
+                </div>
+                <a class="text-link" href="/discover">See everyone <span>→</span></a>
+            </div>
+
+            <div class="progress-grid">
+                <article class="progress-card reveal">
+                    <div class="person">
+                        <div class="avatar avatar--sage">S</div>
+                        <div>
+                            <h3>Sarah</h3>
+                            <p>Singing · Day 18</p>
+                        </div>
+                        <button class="more-button" aria-label="More options">•••</button>
+                    </div>
+
+                    <p class="progress-text">
+                        Practiced vocals for 30 minutes today.
+                        Finally started working on the song I've been avoiding.
+                    </p>
+
+                    <div class="media-placeholder media-placeholder--music">
+                        <span>♪</span>
+                        <div>
+                            <strong>Today's practice</strong>
+                            <small>Voice note · 00:42</small>
+                        </div>
+                        <button class="play-button" aria-label="Play voice note">▶</button>
+                    </div>
+
+                    <div class="card-footer">
+                        <span>Today · 09:42</span>
+                        <button class="encourage-button">♡ <span>Encourage</span></button>
+                    </div>
+                </article>
+
+                <article class="progress-card reveal reveal-delay">
+                    <div class="person">
+                        <div class="avatar avatar--gold">D</div>
+                        <div>
+                            <h3>Daniel</h3>
+                            <p>Acting · Day 9</p>
+                        </div>
+                        <button class="more-button" aria-label="More options">•••</button>
+                    </div>
+
+                    <p class="progress-text">
+                        Finished my first monologue without stopping halfway through.
+                        That felt different.
+                    </p>
+
+                    <div class="quote-media">
+                        <span>“</span>
+                        <p>Don't wait until you're confident. Practice until confidence has something to stand on.</p>
+                    </div>
+
+                    <div class="card-footer">
+                        <span>Yesterday</span>
+                        <button class="encourage-button">♡ <span>Encourage</span></button>
+                    </div>
+                </article>
+
+                <article class="progress-card reveal">
+                    <div class="person">
+                        <div class="avatar avatar--blue">M</div>
+                        <div>
+                            <h3>Michael</h3>
+                            <p>Photography · Day 24</p>
+                        </div>
+                        <button class="more-button" aria-label="More options">•••</button>
+                    </div>
+
+                    <p class="progress-text">
+                        Went outside and took 20 photos.
+                        Three actually looked good. That's progress.
+                    </p>
+
+                    <div class="photo-placeholder">
+                        <span>PHOTO JOURNAL</span>
+                        <strong>20 → 3</strong>
+                        <small>Good enough to keep going.</small>
+                    </div>
+
+                    <div class="card-footer">
+                        <span>Yesterday</span>
+                        <button class="encourage-button">♡ <span>Encourage</span></button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SONG + RESOURCES -->
+        <section class="resources shell reveal">
+            <div class="resource-main">
+                <div class="resource-copy">
+                    <p class="eyebrow">ONE SONG FOR THE DAY</p>
+                    <h2>What are you<br><span>listening to?</span></h2>
+                    <p>Recommend a song that helped you create, pray, focus, heal or simply enjoy being alive.</p>
+                    <button class="ghost-button" id="recommendSong">Recommend a song <span>+</span></button>
+                </div>
+                <div class="record-card">
+                    <div class="record-disc"></div>
+                    <div class="record-label">PLAY<br><small>YOUR DAY</small></div>
+                </div>
+            </div>
+
+            <aside class="resource-side">
+                <p class="eyebrow">GROWTH TOOLKIT</p>
+                <h3>Useful things from people who are learning too.</h3>
+                <ul>
+                    <li><span>01</span> Acting exercises</li>
+                    <li><span>02</span> Vocal warm-ups</li>
+                    <li><span>03</span> Creative prompts</li>
+                    <li><span>04</span> Books & courses</li>
+                </ul>
+            </aside>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="final-cta shell reveal">
+            <div class="cta-inner">
+                <p class="eyebrow">DON'T WAIT FOR THE PERFECT TIME</p>
+                <h2>Make room for the<br><span>person you could become.</span></h2>
+                <p>Start with one small thing. Document it. Return tomorrow.</p>
+                <a href="/signup" class="primary-button magnetic">Create your journey <span>↗</span></a>
+            </div>
+            <div class="cta-mark" aria-hidden="true">✦</div>
+        </section>
+    </main>
+
+    <footer class="footer shell">
+        <div>
+            <a href="/" class="logo">grow<span>.</span></a>
+            <p>Progress over perfection.</p>
         </div>
-
-
-        <div class="progress-grid">
-
-            <article class="progress-card">
-
-                <div class="person">
-                    <div class="avatar">S</div>
-
-                    <div>
-                        <h3>Sarah</h3>
-                        <p>Singing</p>
-                    </div>
-                </div>
-
-                <p class="progress-text">
-                    Practiced vocals for 30 minutes today.
-                    Finally started working on the song
-                    I've been avoiding.
-                </p>
-
-                <div class="card-footer">
-                    <span>Today</span>
-                    <button>♡ Encourage</button>
-                </div>
-
-            </article>
-
-
-            <article class="progress-card">
-
-                <div class="person">
-                    <div class="avatar">D</div>
-
-                    <div>
-                        <h3>Daniel</h3>
-                        <p>Acting</p>
-                    </div>
-                </div>
-
-                <p class="progress-text">
-                    Finished my first monologue without
-                    stopping halfway through.
-                </p>
-
-                <div class="card-footer">
-                    <span>Yesterday</span>
-                    <button>♡ Encourage</button>
-                </div>
-
-            </article>
-
-
-            <article class="progress-card">
-
-                <div class="person">
-                    <div class="avatar">M</div>
-
-                    <div>
-                        <h3>Michael</h3>
-                        <p>Photography</p>
-                    </div>
-                </div>
-
-                <p class="progress-text">
-                    Went outside and took 20 photos.
-                    Three actually looked good.
-                    That's progress.
-                </p>
-
-                <div class="card-footer">
-                    <span>Yesterday</span>
-                    <button>♡ Encourage</button>
-                </div>
-
-            </article>
-
+        <div class="footer-links">
+            <a href="/discover">Discover</a>
+            <a href="#today">Today</a>
+            <a href="#journey">Journey</a>
         </div>
+    </footer>
 
-    </section>
+    <!-- Minimal modal: later this becomes a real POST/upload flow. -->
+    <div class="modal" id="checkinModal" aria-hidden="true">
+        <div class="modal-backdrop" data-close-modal></div>
+        <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="checkinTitle">
+            <button class="modal-close" id="closeCheckin" aria-label="Close">×</button>
+            <p class="eyebrow">TODAY'S SMALL STEP</p>
+            <h2 id="checkinTitle">What did you do today?</h2>
+            <p class="modal-copy">No polished story. Just an honest record.</p>
 
+            <label for="progressText">Your progress</label>
+            <textarea id="progressText" maxlength="280" placeholder="I practiced..."></textarea>
+            <div class="character-count"><span id="charCount">0</span>/280</div>
 
-    <!-- CALL TO ACTION -->
+            <div class="modal-actions">
+                <button class="ghost-button" data-close-modal>Maybe later</button>
+                <button class="primary-button" id="saveProgress">Save progress <span>✓</span></button>
+            </div>
+            <p class="save-message" id="saveMessage" role="status"></p>
+        </section>
+    </div>
 
-    <section class="final-cta">
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-        <p class="eyebrow">DON'T WAIT FOR THE PERFECT TIME</p>
-
-        <h2>
-            Start with one small thing.
-        </h2>
-
-        <p>
-            Write down what you want to become.
-            Then come back tomorrow and tell us what you did.
-        </p>
-
-        <a href="/signup" class="primary-button">
-            Create your journey
-        </a>
-
-    </section>
-
-</main>
-
-
-<footer>
-    <p>grow. — progress over perfection.</p>
-</footer>
-
-<script src="/js/main.js"></script>
-
+    <script src="/js/main.js"></script>
 </body>
 </html>

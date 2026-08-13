@@ -1,0 +1,74 @@
+<section class="discover-page">
+
+    <div class="discover-intro">
+
+        <p class="eyebrow">
+            THE COMMUNITY
+        </p>
+
+        <h1>
+            People are growing.
+        </h1>
+
+        <p>
+            Discover what your friends are passionate about,
+            see their progress, and encourage them along the way.
+        </p>
+
+    </div>
+
+    <div class="openCheckin">
+
+        <a class="btn-link" href="./share">   
+            + Share Your Progress
+        </a>    
+    </div>
+
+
+    <section class="progress-grid">
+
+        <% people.forEach(person => { %>
+
+            <article class="progress-card">
+
+                <div class="person">
+
+                    <div class="avatar">
+                        <%= person.name.charAt(0) %>
+                    </div>
+
+                    <div>
+                        <h2>
+                            <%= person.name %>
+                        </h2>
+
+                        <p class="talent">
+                            <%= person.talent %>
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <p class="progress-text">
+                    <%= person.progress %>
+                </p>
+
+
+                <div class="card-footer">
+
+                    <span>Today</span>
+
+                    <button>
+                        ♡ Encourage
+                    </button>
+
+                </div>
+
+            </article>
+
+        <% }) %>
+
+    </section>
+
+</section>

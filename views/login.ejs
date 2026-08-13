@@ -1,0 +1,69 @@
+<link rel="stylesheet" href="/css/auth.css">
+
+<section class="auth-page">
+    <div class="auth-shell">
+
+        <aside class="auth-visual">
+            <a href="/" class="auth-mark">grow<span>.</span></a>
+
+            <div class="visual-copy">
+                <p class="eyebrow">WELCOME BACK</p>
+                <h1>Keep going.<br><em>Keep becoming.</em></h1>
+                <p>
+                    Your journey is still here.
+                    Come back and take the next small step.
+                </p>
+            </div>
+
+            <div class="visual-note">
+                <span class="note-dot"></span>
+                one day at a time.
+            </div>
+        </aside>
+
+        <main class="auth-content">
+            <div class="auth-card">
+                <div class="auth-heading">
+                    <p class="eyebrow">YOUR JOURNEY</p>
+                    <h2>Good to see you.</h2>
+                    <p>
+                        Sign in and continue from where you left off.
+                    </p>
+                </div>
+
+                <form action="/login" method="POST" class="auth-form">
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="you@example.com"
+                               autocomplete="email" required>
+                    </div>
+
+                    <div class="field">
+                        <div class="label-row">
+                            <label for="password">Password</label>
+                            <a href="#" class="quiet-link">Forgot password?</a>
+                        </div>
+                        <input type="password" id="password" name="password"
+                               placeholder="Your password"
+                               autocomplete="current-password" required>
+                    </div>
+
+                    <button type="submit" class="auth-button">
+                        Continue my journey <span aria-hidden="true">→</span>
+                    </button>
+                </form>
+
+                <p class="auth-switch">
+                    New to grow?
+                    <a href="/signup">Create an account</a>
+                </p>
+
+                <p class="auth-footnote">
+                    A quieter place to remember what you're working toward.
+                </p>
+            </div>
+        </main>
+
+    </div>
+</section>
