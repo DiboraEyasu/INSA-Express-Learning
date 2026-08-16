@@ -156,7 +156,7 @@
                     <div class="checkin-orb" aria-hidden="true">✦</div>
                     <p class="eyebrow">DAILY CHECK-IN</p>
                     <h3>What did you give your future self today?</h3>
-                    <p>Write one sentence now. Add media later when the real backend arrives.</p>
+                    <p>Write one sentence now. It gets saved to the database.</p>
 
                     <button class="primary-button full-width" id="openCheckin">
                         Write today's progress <span>→</span>
@@ -318,7 +318,7 @@
         </div>
     </footer>
 
-    <!-- Minimal modal: later this becomes a real POST/upload flow. -->
+    <!-- Check-in modal: saves to POST /api/progress via fetch (see main.js) -->
     <div class="modal" id="checkinModal" aria-hidden="true">
         <div class="modal-backdrop" data-close-modal></div>
         <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="checkinTitle">
