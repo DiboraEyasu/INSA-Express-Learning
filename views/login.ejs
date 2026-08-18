@@ -32,6 +32,9 @@
                 </div>
 
                 <form action="/login" method="POST" class="auth-form">
+                    <% if (error) { %>
+                        <p class="auth-error"><%= error %></p>
+                    <% } %>
                     <div class="field">
                         <label for="email">Email</label>
                         <input type="email" id="email" name="email"

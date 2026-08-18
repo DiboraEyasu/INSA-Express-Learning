@@ -27,6 +27,10 @@
 
     <section class="progress-grid">
 
+        <% if (people.length === 0) { %>
+            <p class="empty-state">Nothing shared yet. Be the first to document a small step!</p>
+        <% } %>
+
         <% people.forEach(person => { %>
 
             <article class="progress-card">
@@ -34,16 +38,16 @@
                 <div class="person">
 
                     <div class="avatar">
-                        <%= person.name.charAt(0) %>
+                        <%= person.author.charAt(0).toUpperCase() %>
                     </div>
 
                     <div>
                         <h2>
-                            <%= person.name %>
+                            <%= person.author %>
                         </h2>
 
                         <p class="talent">
-                            <%= person.talent %>
+                            <%= person.talent || 'showing up' %>
                         </p>
                     </div>
 
@@ -51,13 +55,13 @@
 
 
                 <p class="progress-text">
-                    <%= person.progress %>
+                    <%= person.text %>
                 </p>
 
 
                 <div class="card-footer">
 
-                    <span>Today</span>
+                    <span><%= new Date(person.created_at).toLocaleDateString() %></span>
 
                     <button>
                         ♡ Encourage

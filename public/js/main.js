@@ -62,7 +62,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (saveMessage) saveMessage.textContent = "";
     };
 
-    openCheckin?.addEventListener("click", openModal);
+    modal?.addEventListener("click", openModal);
     closeCheckin?.addEventListener("click", closeModal);
 
     document.querySelectorAll("[data-close-modal]").forEach(element => {
@@ -80,8 +80,8 @@ document.addEventListener("DOMContentLoaded", () => {
         if (charCount) charCount.textContent = progressText.value.length;
     });
 
-    // Demo save — later replace with fetch("/api/progress", ...)
-    saveProgress?.addEventListener("click", () => {
+    // Save progress to the backend with fetch()
+    saveProgress?.addEventListener("click", async () => {
         const text = progressText.value.trim();
 
         if (!text) {
@@ -90,11 +90,33 @@ document.addEventListener("DOMContentLoaded", () => {
             return;
         }
 
-        localStorage.setItem("grow-demo-progress", text);
-        saveMessage.textContent = "Saved for this demo. Tomorrow, add the real backend.";
-        showToast("Your small step is recorded ✦");
+        saveMessage.textContent = "Saving…";
+        saveProgress.disabled = true;
 
-        setTimeout(closeModal, 1100);
+        try {
+            const response = await fetch("/api/progress", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ text, talent: null })
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                throw new Error(data.error || "Something went wrong.");
+            }
+
+            saveMessage.textContent = "Saved to the database! See it on Discover.";
+            showToast("Your small step is recorded ✦");
+            progressText.value = "";
+            if (charCount) charCount.textContent = "0";
+            setTimeout(closeModal, 1100);
+        } catch (err) {
+            saveMessage.textContent = "Could not save: " + err.message;
+            showToast("Could not reach the server.");
+        } finally {
+            saveProgress.disabled = false;
+        }
     });
 
     // Encourage buttons
